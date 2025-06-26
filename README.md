@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Power AI Landing
 
-## Getting Started
+Este projeto é um site de landing page e dashboard para uma empresa de soluções de IA.
 
-First, run the development server:
+## Tecnologias Utilizadas
+
+### Frontend
+
+- Next.js 15
+- React 19
+- TypeScript
+- TailwindCSS
+- Framer Motion
+- Lucide React
+- Recharts
+
+### Backend
+
+- Node.js
+- Express
+- MongoDB
+- Mongoose
+- JWT
+- Nodemailer
+
+## Requisitos
+
+- Node.js 16+
+- MongoDB 5+
+
+## Executando o Projeto
+
+### Configuração Inicial
+
+1. Clone o repositório
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/seu-usuario/power-ai-landing.git
+cd power-ai-landing
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Instale as dependências
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. Configure as variáveis de ambiente
 
-## Learn More
+   - Crie um arquivo `.env.local` na raiz do projeto para as variáveis do frontend
+   - O arquivo `.env` já contém as variáveis para o backend (atualize conforme necessário)
 
-To learn more about Next.js, take a look at the following resources:
+4. Inicialize o banco de dados com dados de exemplo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run server:seed
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Desenvolvimento
 
-## Deploy on Vercel
+Para executar o projeto em modo de desenvolvimento:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+# Para executar apenas o frontend
+npm run dev
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Para executar apenas o backend
+npm run server:dev
+
+# Para executar frontend e backend juntos
+npm run dev:all
+```
+
+### Produção
+
+Para construir o projeto para produção:
+
+```bash
+# Build do frontend
+npm run build
+
+# Build do backend
+npm run server:build
+
+# Iniciar servidor de produção (frontend)
+npm start
+
+# Iniciar servidor de produção (backend)
+npm run server:start
+```
+
+## Estrutura do Projeto
+
+### Frontend
+
+- `/src/app`: Páginas da aplicação (incluindo dashboard)
+- `/src/components`: Componentes reutilizáveis
+- `/src/lib`: Utilitários, hooks e serviços
+
+### Backend
+
+- `/server/models`: Modelos de dados MongoDB
+- `/server/routes`: Rotas da API
+- `/server/controllers`: Controladores para manipulação das requisições
+- `/server/middleware`: Middlewares (autenticação, etc.)
+- `/server/utils`: Utilitários (JWT, email, etc.)
+
+## Contas de Demonstração
+
+- **Admin**: admin@example.com / password
+- **Usuário**: demo@example.com / password
+
+## Funcionalidades
+
+- Landing page moderna com animações
+- Formulário de contato com validação
+- Sistema de autenticação completo
+- Dashboard com métricas e gráficos
+- API RESTful completa
+- Armazenamento de dados em MongoDB

@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# backend build directory
+/dist
+
+# MongoDB data directory
+/data/db
